@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="56f9eb84-f7d7-4e73-9de8-696e54650afb" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/architecture/context.md" beforeDir="false" afterPath="$PROJECT_DIR$/architecture/context.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/architecture/readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/architecture/readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/gradlew.bat" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/gradlew.bat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/MonolithApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/MonolithApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/controller/AppUserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/controller/AppUserController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/controller/BookingController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/controller/BookingController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/controller/HotelController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/controller/HotelController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/controller/PromoCodeController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/controller/PromoCodeController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/controller/ReviewController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/controller/ReviewController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/entity/AppUser.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/entity/AppUser.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/entity/Booking.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/entity/Booking.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/entity/Hotel.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/entity/Hotel.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/entity/PromoCode.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/entity/PromoCode.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/entity/Review.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/entity/Review.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/repository/AppUserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/repository/AppUserRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/repository/BookingRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/repository/BookingRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/repository/HotelRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/repository/HotelRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/repository/PromoCodeRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/repository/PromoCodeRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/repository/ReviewRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/repository/ReviewRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/service/AppUserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/service/AppUserService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/service/BookingService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/service/BookingService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/service/HotelService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/service/HotelService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/service/PromoCodeService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/service/PromoCodeService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/service/ReviewService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/java/com/hotelio/monolith/service/ReviewService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotelio-monolith/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/hotelio-monolith/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/monolith/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/monolith/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/monolith/hotelio-monolith-1.0.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/monolith/hotelio-monolith-1.0.0.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task1/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task1/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task1/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task1/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task2/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task2/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task2/booking.proto" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task2/booking.proto" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task2/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task2/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task3/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task3/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task3/booking-subgraph/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task3/booking-subgraph/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task3/booking-subgraph/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task3/booking-subgraph/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task3/booking-subgraph/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task3/booking-subgraph/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task3/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task3/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task3/gateway/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task3/gateway/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task3/gateway/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task3/gateway/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task3/gateway/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task3/gateway/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task3/hotel-subgraph/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task3/hotel-subgraph/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task3/hotel-subgraph/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task3/hotel-subgraph/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task3/hotel-subgraph/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task3/hotel-subgraph/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task4/.gitlab-ci.yml" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task4/.gitlab-ci.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task4/Makefile" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task4/Makefile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task4/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task4/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task4/booking-service/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task4/booking-service/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task4/booking-service/main.go" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task4/booking-service/main.go" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task4/helm/booking-service/Chart.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task4/helm/booking-service/Chart.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task4/helm/booking-service/templates/deployment.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task4/helm/booking-service/templates/deployment.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task4/helm/booking-service/templates/service.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task4/helm/booking-service/templates/service.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task4/helm/booking-service/values.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task4/helm/booking-service/values.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task4/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task4/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task5/check-canary.sh" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task5/check-canary.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task5/check-fallback.sh" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task5/check-fallback.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tasks/task5/check-feature-flag.sh" beforeDir="false" afterPath="$PROJECT_DIR$/tasks/task5/check-feature-flag.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/test/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/init-fixtures.sql" beforeDir="false" afterPath="$PROJECT_DIR$/test/init-fixtures.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/test/readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/regress.sh" beforeDir="false" afterPath="$PROJECT_DIR$/test/regress.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/wait-for-it.sh" beforeDir="false" afterPath="$PROJECT_DIR$/test/wait-for-it.sh" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GradleModuleStateConfig" initialized="true" />
+  <component name="OpenIdeProjectLocalState">
+    <option name="firstOpen" value="false" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3IJu9wmWhLAqXHYIBV2bWm0pYJZ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/nix/Рабочий стол/яндекс.практикум/sprint2/yandex-practicum-sprint2_for_mr&quot;
+  }
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="56f9eb84-f7d7-4e73-9de8-696e54650afb" name="Changes" comment="" />
+      <created>1787494845103</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1787494845103</updated>
+    </task>
+    <servers />
+  </component>
+</project>
